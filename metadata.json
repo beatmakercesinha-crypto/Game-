@@ -1,0 +1,6 @@
+{
+  "name": "BEATZONE RHYTHM",
+  "description": "Futuristic 3D audio-reactive vertical 9:16 rhythm arcade game featuring a four-lane neon music highway, automatic multi-band beat analysis, and 1080x1920 video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

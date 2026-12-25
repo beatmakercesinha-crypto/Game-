@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #04050e;
+    color: #f4f6ff;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek range sliders for audio/speed controls */
+input[type="range"].bz-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(148, 163, 255, 0.22);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].bz-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #00e5ff;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.7);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].bz-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+input[type="range"].bz-slider::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #00e5ff;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.7);
+  cursor: pointer;
+}
+
+@keyframes bz-judgment-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -18%) scale(0.76);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.14);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -78%) scale(0.95);
+  }
+}
+
+.bz-judgment-anim {
+  animation: bz-judgment-pop 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes bz-drop-flash {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, 0) scale(0.92);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -14px) scale(1);
+  }
+}
+
+.bz-drop-anim {
+  animation: bz-drop-flash 1200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes bz-finale-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.bz-finale-anim {
+  animation: bz-finale-in 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes bz-score-pop {
+  0% {
+    transform: scale(1.16);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.bz-score-pop-anim {
+  animation: bz-score-pop 190ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes bz-mult-pop {
+  0% {
+    transform: scale(1.38);
+    filter: brightness(1.45);
+  }
+  100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+}
+
+.bz-mult-pop-anim {
+  animation: bz-mult-pop 320ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes bz-delta-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.86);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.94);
+  }
+}
+
+.bz-delta-pop-anim {
+  animation: bz-delta-pop 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes bz-lane-float {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px) scale(0.72);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, -8px) scale(1.14);
+  }
+  70% {
+    opacity: 0.96;
+    transform: translate(-50%, -34px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -56px) scale(0.92);
+  }
+}
+
+.bz-lane-float-anim {
+  animation: bz-lane-float 560ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
